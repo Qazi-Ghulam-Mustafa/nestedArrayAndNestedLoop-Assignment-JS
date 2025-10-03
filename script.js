@@ -239,17 +239,162 @@
 // Q:15 Find the Smallest number
 // Check each element and keep track of the minimum value.
 
-var num = [
-    [1, 4, 7],
-    [2,5,8],
-    [3,6,9]
-]
-var minimum=Infinity;
-for(var i=0; i<num.length;i++){
-    for(var j=0; j<num[i].length;j++){
-        if(num[i][j]<minimum){
-            minimum=num[i][j];
-        }
-    }
-}
-console.log("The Smallest num = ", minimum)
+// var num = [
+//     [1, 4, 7],
+//     [2,5,8],
+//     [3,6,9]
+// ]
+// var minimum=Infinity;
+// for(var i=0; i<num.length;i++){
+//     for(var j=0; j<num[i].length;j++){
+//         if(num[i][j]<minimum){
+//             minimum=num[i][j];
+//         }
+//     }
+// }
+// console.log("The Smallest num = ", minimum)
+
+// Q:16 Count even numbers
+// Check each element and increase the counter if it’s even.
+// var num=[2,5,8,11,15,17,20]
+// var evenNumber=0;
+// for(var i=0; i<num.length;i++){
+//     if(num[i]%2==0){
+//         evenNumber++;
+//     }
+// }
+// console.log("Total even numbers are : ",evenNumber)
+
+// Q:17Count odd numbers
+// Similar to above, but count odd numbers.
+// var num=[2,5,8,11,15,17,20,21]
+// var oddNumber=0;
+// for(var i=0; i<num.length;i++){
+//     if(num[i]%2!==0){
+//         oddNumber++;
+//     }
+// }
+// console.log("Total Odd NUmber Are : ",oddNumber)
+
+// Q:18 Replace negatives with 0
+// If an element is less than 0, change it to 0. Print the updated array.
+// var num=[-3,1,-2,2,-1,3,4,5,-7,-8]
+// for(var i=0; i<num.length;i++){
+//     if(num[i]<0){
+//        num[i]=0;
+//     }
+// }
+// console.log("Updated Array : ",num)
+
+// Q:19 Count numbers divisible by 5
+// Check if element % 5 == 0, then count it.
+// var num=[1,2,3,5,10,9,15,21,20,35,25]
+// var count=[];
+// for(var i=0;i<num.length;i++){
+//     if(num[i]%5==0){
+//         count++
+//     }
+// }
+// console.log("There are "+count+" numbers in this array")
+
+// Q:21 Print the sum of each row
+// Add all elements in each row separately and print the result per row.
+// Example:
+// Row 1 sum = 6
+// Row 2 sum = 15
+// Row 3 sum = 24
+// var num = [
+//     [1, 2, 3],
+//     [4, 5, 6],
+//     [7, 8, 9]
+// ]
+// for (var i = 0; i < num.length; i++) {
+//     var rowsum = 0;
+//     for (var j = 0; j < num[i].length; j++) {
+//         rowsum += num[i][j];
+//     }
+//     console.log("Row "+ (i+1) + " sum = "+ rowsum)
+// }
+
+// Q:22 Print the sum of each column
+// Add elements column by column and print results.
+// Example:
+// Column 1 sum = 12
+// Column 2 sum = 15
+// Column 3 sum = 18
+// var num = [
+//     [1, 2, 3],
+//     [4, 5, 6],
+//     [7, 8, 9]
+// ]
+// var colCount = num[0].length;
+// for (var col = 0; col < colCount; col++) {
+//     var colsum = 0;
+//     for (var row = 0; row < num.length; row++) {
+//         colsum += num[row][col]
+//     }
+//     console.log("Column " + (col + 1) + "sum= " + colsum)
+// }
+
+// Q:23  Find the row with the largest sum
+// Calculate sum of each row and print which row has the highest total.
+// var num = [
+//     [1, 2, 3],
+//     [4, 5, 6],
+//     [7, 8, 9]
+// ]
+// var maxsum=0;
+// var maxRowIndex=0;
+
+// for(var i=0;i<num.length;i++){
+//    var rowsum=0;
+//     for(var j=0;j<num[i].length;j++){
+//       rowsum+=num[i][j];
+//     }
+//         if(rowsum> maxsum || i===0){
+//         maxsum=rowsum
+//         maxRowIndex=i;
+//     }
+// }
+// console.log("Row "+ (maxRowIndex+1)+ " has the largest sum = "+ maxsum);
+
+// Q:24Find the column with the smallest sum
+// Calculate sum of each column and find which column is smallest.
+// var num = [
+//     [4,2,7],
+//     [1,5,3],
+//     [6,0,8]
+// ]
+// var columnCount=num[0].length;
+// var minSum=0;
+// var minColIndex=0;
+// for(var col=0; col<columnCount;col++){
+//     var colSum=0;
+//      for(var row=0;row<num.length;row++){
+//         colSum+=num[col][row];
+//      }
+//      if(col===0 || colSum<minSum){
+//         minSum=colSum;
+//         minColIndex=col;
+//      }
+// }
+// console.log("col "+(minColIndex+1)+" Has the smallest sum = "+minSum)
+
+// Q:25  Swap first and last rows
+// Exchange the first row with the last row of the array
+// var num=[
+//     [1,2,3],
+//     [4,5,6],
+//     [7,8,9]
+// ]
+// var firstRow=0;
+// var lastRow=num.length-1;
+// for(var i=0;i<num[0].length;i++){
+//     var swap=num[firstRow][i];
+//     num[firstRow][i]=num[lastRow][i];
+//     num[lastRow][i]=swap;
+// }
+// console.log("Number in array after swapping the first and last row");
+// for(var i=0; i<num.length;i++){
+//     console.log(num[i])
+// }
