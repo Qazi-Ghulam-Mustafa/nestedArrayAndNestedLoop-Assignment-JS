@@ -107,15 +107,149 @@
 // * *
 // *
 
-var row = 4
-var star=[];
-for(var i=0;i<row;i++){
-    star[i]="*";
-}
-for(var i=row; i>0;i--){
-    var line=' ';
-    for(var j=0; j<i;j++){
-        line += star[j] +" ";
+// var row = 4
+// var star=[];
+// for(var i=0;i<row;i++){
+//     star[i]="*";
+// }
+// for(var i=row; i>0;i--){
+//     var line=' ';
+//     for(var j=0; j<i;j++){
+//         line += star[j] +" ";
+//     }
+//     console.log(line.trim())
+// }
+
+// Q:8 Print a checkerboard pattern with # and . like a chessboard.
+// #.#.#.#.
+// .#.#.#.#
+// #.#.#.#.
+// .#.#.#.#
+
+// var row = 4;
+// var column = 8;
+// var board = [];
+// for (var i = 0; i < row; i++) {
+//     var line = " ";
+//     for (var j = 0; j < column; j++) {
+//         if ((i + j) % 2 == 0) {
+//             line += "#";
+//         } else {
+//             line += ".";
+//         }
+//     }
+//     board.push(line);
+// }
+// for (var i=0; i<board.length;i++){
+//     console.log(board[i]);
+// }
+
+// Q:9 Print all elements row by row
+//     Make a 3×3 array and use nested loops to print each element row by row.
+//     Example:
+//     1 2 3
+//     4 5 6
+//     7  8 9
+
+// var num = [
+//     [1, 2, 3, ""],
+//     [4, 5, 6, ""],
+//     [7, "", 8, 9]
+// ]
+// for (var i = 0; i < 4; i++) {
+//     var row = "";
+//     for (var j = 0; j < 4; j++) {
+//         row += num[i][j] +" ";
+//     }
+//     console.log(row)
+// }
+
+// Q:10 Print all elements column by column
+//      Instead of going row by row, print elements column by column.
+//      Example:
+//      1 4 7
+//      
+//      2  5 8
+//      3  6 9
+
+// var num=[
+//     [1,4,7,''],
+//     [2,'',5,8],
+//     [3,'',6,9]
+// ]
+// for(var i=0;i<4; i++){
+//     var row="";
+//     for(var j=0;j<4;j++){
+//         row+=num[i][j]+" ";
+//     }
+//     console.log(row)
+// }
+
+// Q:11 Find the sum of all numbers
+//      Add all numbers in the 2D array and print the total.
+// var num=[
+//     [1,2,3],
+//     [4,5,6],
+//     [7,8,9]
+// ]
+// var total=0
+// for(var i=0;i<num.length;i++ ){
+//     for(var j=0; j<num.length;j++){
+//         total+=num[i][j];
+//     }
+// }
+// console.log("Sum of All numbers="+total)
+
+// Q:12 Find the average of all numbers
+//      Add all numbers and divide by the total count of elements.
+// var num = [
+//     [1, 4, 7],
+//     [2, 5, 8],
+//     [3, 6, 9]
+// ]
+// var total = 0;
+// var count = 0;
+// for (var i = 0; i < num.length; i++) {
+//     for (var j = 0; j < num[i].length; j++) {
+//         total += num[i][j];
+//         count++;
+//     }
+// }
+// var average = total / count;
+
+// console.log("Average = " + average)
+
+// Q:14 Find the largest number
+// Check each element and keep track of the maximum value.
+// var num = [
+//     [1, 4, 7],
+//     [2,5,8],
+//     [3,6,9]
+// ]
+// var max=-Infinity;
+// for(var i=0; i<num.length;i++){
+//     for(var j=0; j<num[i].length;j++){
+//         if(num[i][j]>max){
+//             max=num[i][j];
+//         }
+//     }
+// }
+// console.log("The largets num = ",max)
+
+// Q:15 Find the Smallest number
+// Check each element and keep track of the minimum value.
+
+var num = [
+    [1, 4, 7],
+    [2,5,8],
+    [3,6,9]
+]
+var minimum=Infinity;
+for(var i=0; i<num.length;i++){
+    for(var j=0; j<num[i].length;j++){
+        if(num[i][j]<minimum){
+            minimum=num[i][j];
+        }
     }
-    console.log(line.trim())
 }
+console.log("The Smallest num = ", minimum)
