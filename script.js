@@ -398,3 +398,94 @@
 // for(var i=0; i<num.length;i++){
 //     console.log(num[i])
 // }
+
+// Q:26  Swap first and last columns
+// Exchange the first column with the last column of the array.
+
+// var num=[
+//     [1,2,3],
+//     [4,5,6],
+//     [7,8,9]
+// ]
+// var row=num.length;
+// for(var i=0;i<row;i++){
+//     var swap=num[i][0];
+//     num[i][0]=num[i][num[i].length-1];
+//     num[i][num[i].length-1]=swap;
+// }
+// console.log(num)
+
+// Q:27 Transpose a matrix
+// Flip the matrix: rows become columns.
+// Example:
+// 1 2 3   1 4 7
+// 4 5 6 → 2 5 8
+// 7 8 9   3 6 9
+
+// var num = [
+//     [1, 2, 3],
+//     [4, 5, 6],
+//     [7, 8, 9]
+// ]
+// var Transpose = [];
+// for (var i = 0; i < num[0].length; i++) {
+//     Transpose[i] = [];
+//     for (var j = 0; j < num.length; j++) {
+//         Transpose[i][j] = num[j][i]
+//     }
+// }
+// for (var i = 0; i < Transpose.length; i++) {
+//     console.log(Transpose[i].join(" "));
+// }
+
+// Q:28 Print diagonal elements
+// Print elements where row index = column index.
+// Example: 1, 5, 9 from the above matrix
+
+// var num=[
+//     [1,2,3],
+//     [4,5,6],
+//     [7,8,9]
+// ]
+// for(var i=0; i<num.length;i++){
+//     console.log(num[i][i])
+// }
+
+// Q:29  Find the sum of diagonal elements
+// Add the numbers on the diagonal (like 1+5+9).
+
+// var num = [
+//     [1, 2, 3],
+//     [4, 5, 6],
+//     [7, 8, 9]
+// ]
+// var sum = 0;
+// for (var i = 0; i < num.length; i++) {
+//     sum = sum + num[i][i]
+// }
+// console.log(sum)
+
+// Q:30 Print border elements
+// Print only first row, last row, first column, and last column.
+// Example (for 3×3):
+// 1 2 3
+// 4   6
+// 7 8 9
+
+var num = [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+]
+for (var i = 0; i < num.length; i++) {
+   var row = "";
+    for (var j = 0; j < num[0].length; j++) {
+        if (i === 0 || i === num.length - 1 || j === 0 || j === num[0].length - 1) {
+            row += num[i][j] + " ";
+        } else {
+            row += "  ";
+        }
+    }
+
+console.log(row)
+}
